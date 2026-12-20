@@ -1,6 +1,6 @@
 # k-vector-arc
 
-K1450 · 椭圆弧求值 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1450 · 椭圆弧求值 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 椭圆弧参数化求值器，校验正半轴(rx,ry>0)与扫描角范围(-360..360)，估算弧长与起终点象限坐标。
 
@@ -11,7 +11,7 @@ K1450 · 椭圆弧求值 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import vector_arc;`：
 
 ```sh
-k add kense-labs/k-vector-arc --version "^0.1.0"
+k add kense-labs/k-vector-arc --version "^0.1.1"
 k lock
 k audit
 ```
