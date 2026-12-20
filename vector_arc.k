@@ -1,7 +1,7 @@
 namespace vector_arc;
 
 import std;
-import .internal.core;
+import .internal.vector_arc_core;
 
 struct ArcSpec {
     rx:        i64 = 100,
@@ -37,7 +37,7 @@ fn trace_arc(req: ArcSpec&) -> ArcTrace {
         ok:         true,
         rc:         0,
         end_deg:    req.start_deg + req.sweep_deg,
-        arc_length: core::approx_arc_len(req.rx, req.ry, req.sweep_deg),
+        arc_length: vector_arc_core::approx_arc_len(req.rx, req.ry, req.sweep_deg),
         segments:   segs,
     };
 }

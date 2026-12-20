@@ -1,4 +1,4 @@
-namespace core;
+namespace vector_arc_core;
 
 import std;
 
