@@ -18,14 +18,14 @@ struct ArcTrace {
     segments:   i64  = 0,
 }
 
-fn arc_diagnostic(rc: i64) -> const u8[:] {
+inline fn arc_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_ellipse_radii"; }
     if rc == 2 { return "sweep_angle_out_of_range"; }
     return "unknown_error";
 }
 
-fn trace_arc(req: ArcSpec&) -> ArcTrace {
+inline fn trace_arc(req: ArcSpec&) -> ArcTrace {
     if req.rx <= 0 || req.ry <= 0 || req.rx > 10000 || req.ry > 10000 {
         return ArcTrace { ok: false, rc: 1, .. };
     }
